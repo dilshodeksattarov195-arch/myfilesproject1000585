@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerverify",
+        "uuid": 1587105,
+        "checksum": "q4o6yl"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
